@@ -1,0 +1,39 @@
+# Android / IntelliJ
+*.iml
+.gradle/
+/local.properties
+/.idea/
+/build/
+/app/build/
+
+# CMake / Native
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+build/
+*.o
+*.so
+*.a
+
+# Node / TypeScript
+node_modules/
+dist/
+*.js
+*.map
+
+# Webpack / VS Code
+.vscode/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Keystores
+*.keystore
+*.jks
+
+# Package manager locks (optional)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
