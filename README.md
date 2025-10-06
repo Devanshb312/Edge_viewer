@@ -1,36 +1,31 @@
-# EdgeViewer - Starter Project (Kotlin, CMake-only OpenCV, Plain TS)
+# EdgeViewer
 
-This is a starter template for the Real-Time Edge Detection Viewer assessment.
-Language choices:
-1. Android: Kotlin
-2. OpenCV: CMake configuration only (no prebuilt binaries included)
-3. Web: Plain TypeScript + HTML
+EdgeViewer is a compact toolkit for experimenting with real-time edge detection across two targets: an Android app that uses native code and a lightweight web viewer implemented in TypeScript.
 
-Project structure:
-- app/: Android Kotlin code
-- jni/: C++ native code + CMakeLists.txt
-- gl/: OpenGL renderer and shaders
-- web/: TypeScript viewer
+Core aspects
+- Android app (Kotlin) with native image processing in C++.
+- Native build using CMake so you can integrate your own OpenCV configuration.
+- Simple Web viewer (TypeScript + HTML) useful for quick visualization and testing.
 
-**How to use**
-1. Install Android SDK & NDK, OpenCV on your system.
-2. Open this folder in VS Code.
-3. Build the native library using CMake (configure to find OpenCV).
-4. Compile and install the Android app on a physical device.
-5. In `web/`, run `tsc` to compile TypeScript to JavaScript.
+Repository layout
+- `app/` — Android application source (Kotlin)
+- `jni/` — Native C++ code and `CMakeLists.txt`
+- `gl/` — OpenGL helper and shader sources
+- `web/` — TypeScript viewer and `index.html`
 
-See comments in files for implementation notes.
+Getting started
+1. Install the Android SDK, NDK, and a suitable OpenCV installation for native builds.
+2. Open the project in your IDE (Android Studio or VS Code).
+3. Build the native library with CMake (ensure CMake can find OpenCV on your system).
+4. Build and install the Android app on a device.
 
-Sharing / assignment note
--------------------------
-You may share this project on GitHub if:
-- This is your original work or you have permission from the author(s).
-- The repository contains no secrets (API keys, keystores, credentials) and you have removed or rotated any sensitive items.
-If this is for an assignment, check your course rules or ask the instructor before publishing.
+Web viewer (quick)
+1. Install Node.js and TypeScript if you don't already have them: `npm install -g typescript`.
+2. Open a terminal in `web/` and run `tsc` to compile TypeScript to JavaScript.
+3. Open `web/index.html` in your browser to view the sample frame and renderer.
 
-Quick run (web viewer)
-----------------------
-1. Install Node.js and TypeScript (`npm install -g typescript`).
-2. From the `web/` folder run `tsc` to produce `main.js` and open `index.html` in a browser.
+Notes
+- This repo purposely uses CMake for native builds so you can configure OpenCV locally.
+- Remove or rotate any sensitive files (keystores, API keys) before sharing publicly.
 
-If you want, follow the companion steps in this repo to create a clean commit history before pushing to GitHub.
+If you'd like, I can help polish the README more (add screenshots, running examples, or a small quickstart), or create a clean commit history and push to GitHub with modular commits.
